@@ -1,0 +1,7 @@
+$ python -m experiments.resolver --instance data/test_instances/graph1.hcp --algorithm aco_ls --seed 0 --time-limit 30
+Instancia graph1: n=66, m=99 | algoritmo aco_ls | semilla 0
+Aristas faltantes: 0 | ciclo hamiltoniano válido: SÍ | 0.12 s | 95 evaluaciones
+Arreglo de vértices propuesto (regresa al primero): [1, 9, 25, 46, 3, 40, 59, 54, 11, 45, 38, 22, 60, 27, 65, 43, 26, 64, 58, 7, 31, 29, 41, 42, 4, 47, 50, 8, 63, 15, '...', 55, 12, 21, 34, 39, 5, 18, 23, 49, 61]
+Tour guardado en results/tours/aco_ls_graph1_s0.tour
+
+# tiempo real: 0.32 s

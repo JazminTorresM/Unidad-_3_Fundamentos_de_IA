@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# Instancias extraídas de data/FHCPCS.7z (se regeneran)
+data/instances/*.hcp
+results/seguimiento_fhcp/.lock
+
+# Archivos locales que no forman parte de la entrega
+datos.txt
+*.mp4

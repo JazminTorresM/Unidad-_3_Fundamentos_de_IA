@@ -1,0 +1,2 @@
+python 3.14.6 | Linux-7.2.7-valve2-2-neptune-72-g31504582a073-x86_64-with-glibc2.43 | x86_64 | núcleos 8 | workers 7
+fecha 2026-11-10 12:26:05 | max_evals 100000000 | time_limit 60.0s | seeds 0..9

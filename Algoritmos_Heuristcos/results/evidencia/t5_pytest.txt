@@ -1,0 +1,5 @@
+$ python -m pytest -q
+..............................................s..                        [100%]
+48 passed, 1 skipped in 21.44s
+
+# tiempo real: 21.79 s

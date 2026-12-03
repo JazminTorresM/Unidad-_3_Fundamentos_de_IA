@@ -1,0 +1,12 @@
+,graph1,graph172,graph24,graph41,instancias_resueltas
+ACO + 2-opt + prepro.,1,0,0,0,1
+ACO + 2-opt,1,0,0,0,1
+ACO,0,0,0,0,0
+GA (ER),0,0,0,0,0
+GA,0,0,0,0,0
+SA (2-opt),0,0,0,0,0
+SA (swap),0,0,0,0,0
+Bee Colony,0,0,0,0,0
+DE,0,0,0,0,0
+PSO,0,0,0,0,0
+Aleatoria,0,0,0,0,0

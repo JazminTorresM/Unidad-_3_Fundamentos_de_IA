@@ -1,0 +1,13 @@
+NAME : sa_2opt envelope6
+COMMENT : Tour encontrado
+TYPE : TOUR
+DIMENSION : 6
+TOUR_SECTION
+1
+5
+4
+3
+6
+2
+-1
+EOF

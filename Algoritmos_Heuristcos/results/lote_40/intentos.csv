@@ -1,0 +1,134 @@
+archivo,metodo,semilla,limite_s,segundos,faltantes,resuelto,estado
+graph9.hcp,ACO + 2-opt + preprocesamiento,11,12,12.001,1,0,sin ciclo encontrado
+graph7.hcp,ACO + 2-opt + preprocesamiento,11,12,12.002,1,0,sin ciclo encontrado
+graph5.hcp,ACO + 2-opt + preprocesamiento,11,12,12.002,1,0,sin ciclo encontrado
+graph13.hcp,ACO + 2-opt + preprocesamiento,11,12,12.001,1,0,sin ciclo encontrado
+graph11.hcp,ACO + 2-opt + preprocesamiento,11,12,12.002,1,0,sin ciclo encontrado
+graph15.hcp,ACO + 2-opt + preprocesamiento,11,12,12.002,1,0,sin ciclo encontrado
+graph16.hcp,ACO + 2-opt + preprocesamiento,11,12,12.002,1,0,sin ciclo encontrado
+graph21.hcp,ACO + 2-opt + preprocesamiento,11,12,12.002,1,0,sin ciclo encontrado
+graph22.hcp,ACO + 2-opt + preprocesamiento,11,12,12.002,1,0,sin ciclo encontrado
+graph17.hcp,ACO + 2-opt + preprocesamiento,11,12,12.001,1,0,sin ciclo encontrado
+graph20.hcp,ACO + 2-opt + preprocesamiento,11,12,12.004,1,0,sin ciclo encontrado
+graph19.hcp,ACO + 2-opt + preprocesamiento,11,12,12.011,1,0,sin ciclo encontrado
+graph25.hcp,ACO + 2-opt + preprocesamiento,11,12,12.001,1,0,sin ciclo encontrado
+graph28.hcp,ACO + 2-opt + preprocesamiento,11,12,12.004,1,0,sin ciclo encontrado
+graph24.hcp,ACO + 2-opt + preprocesamiento,11,12,12.006,1,0,sin ciclo encontrado
+graph29.hcp,ACO + 2-opt + preprocesamiento,11,12,12.007,1,0,sin ciclo encontrado
+graph26.hcp,ACO + 2-opt + preprocesamiento,11,12,12.009,1,0,sin ciclo encontrado
+graph30.hcp,ACO + 2-opt + preprocesamiento,11,12,12.014,1,0,sin ciclo encontrado
+graph32.hcp,ACO + 2-opt + preprocesamiento,11,12,12.005,1,0,sin ciclo encontrado
+graph34.hcp,ACO + 2-opt + preprocesamiento,11,12,12.002,1,0,sin ciclo encontrado
+graph33.hcp,ACO + 2-opt + preprocesamiento,11,12,12.007,1,0,sin ciclo encontrado
+graph36.hcp,ACO + 2-opt + preprocesamiento,11,12,12.008,1,0,sin ciclo encontrado
+graph37.hcp,ACO + 2-opt + preprocesamiento,11,12,12.012,1,0,sin ciclo encontrado
+graph38.hcp,ACO + 2-opt + preprocesamiento,11,12,12.007,1,0,sin ciclo encontrado
+graph40.hcp,ACO + 2-opt + preprocesamiento,11,12,12.005,1,0,sin ciclo encontrado
+graph41.hcp,ACO + 2-opt + preprocesamiento,11,12,12.011,1,0,sin ciclo encontrado
+graph44.hcp,ACO + 2-opt + preprocesamiento,11,12,12.013,1,0,sin ciclo encontrado
+graph42.hcp,ACO + 2-opt + preprocesamiento,11,12,12.019,1,0,sin ciclo encontrado
+graph45.hcp,ACO + 2-opt + preprocesamiento,11,12,12.02,1,0,sin ciclo encontrado
+graph46.hcp,ACO + 2-opt + preprocesamiento,11,12,12.066,1,0,sin ciclo encontrado
+graph49.hcp,ACO + 2-opt + preprocesamiento,11,12,12.009,3,0,sin ciclo encontrado
+graph47.hcp,ACO + 2-opt + preprocesamiento,11,12,12.021,2,0,sin ciclo encontrado
+graph51.hcp,ACO + 2-opt + preprocesamiento,11,12,12.02,1,0,sin ciclo encontrado
+graph52.hcp,ACO + 2-opt + preprocesamiento,11,12,12.019,5,0,sin ciclo encontrado
+graph50.hcp,ACO + 2-opt + preprocesamiento,11,12,12.041,1,0,sin ciclo encontrado
+graph53.hcp,ACO + 2-opt + preprocesamiento,11,12,12.018,5,0,sin ciclo encontrado
+graph54.hcp,ACO + 2-opt + preprocesamiento,11,12,12.004,1,0,sin ciclo encontrado
+graph55.hcp,ACO + 2-opt + preprocesamiento,11,12,12.02,1,0,sin ciclo encontrado
+graph57.hcp,ACO + 2-opt + preprocesamiento,11,12,12.01,3,0,sin ciclo encontrado
+graph58.hcp,ACO + 2-opt + preprocesamiento,11,12,12.007,1,0,sin ciclo encontrado
+graph5.hcp,MILP con eliminación de subciclos,12,18,18.002,,0,sin ciclo encontrado
+graph7.hcp,MILP con eliminación de subciclos,12,18,18.005,,0,sin ciclo encontrado
+graph11.hcp,MILP con eliminación de subciclos,12,18,18.01,,0,sin ciclo encontrado
+graph13.hcp,MILP con eliminación de subciclos,12,18,18.01,,0,sin ciclo encontrado
+graph9.hcp,MILP con eliminación de subciclos,12,18,18.022,,0,sin ciclo encontrado
+graph15.hcp,MILP con eliminación de subciclos,12,18,18.04,,0,sin ciclo encontrado
+graph21.hcp,MILP con eliminación de subciclos,12,18,1.017,0,1,resuelto
+graph16.hcp,MILP con eliminación de subciclos,12,18,3.246,0,1,resuelto
+graph25.hcp,MILP con eliminación de subciclos,12,18,1.489,0,1,resuelto
+graph17.hcp,MILP con eliminación de subciclos,12,18,18.01,,0,sin ciclo encontrado
+graph20.hcp,MILP con eliminación de subciclos,12,18,18.014,,0,sin ciclo encontrado
+graph19.hcp,MILP con eliminación de subciclos,12,18,18.02,,0,sin ciclo encontrado
+graph22.hcp,MILP con eliminación de subciclos,12,18,18.005,,0,sin ciclo encontrado
+graph24.hcp,MILP con eliminación de subciclos,12,18,18.006,,0,sin ciclo encontrado
+graph33.hcp,MILP con eliminación de subciclos,12,18,1.324,0,1,resuelto
+graph29.hcp,MILP con eliminación de subciclos,12,18,2.373,0,1,resuelto
+graph26.hcp,MILP con eliminación de subciclos,12,18,18.034,,0,sin ciclo encontrado
+graph37.hcp,MILP con eliminación de subciclos,12,18,3.428,0,1,resuelto
+graph28.hcp,MILP con eliminación de subciclos,12,18,18.011,,0,sin ciclo encontrado
+graph30.hcp,MILP con eliminación de subciclos,12,18,18.006,,0,sin ciclo encontrado
+graph32.hcp,MILP con eliminación de subciclos,12,18,18.019,,0,sin ciclo encontrado
+graph41.hcp,MILP con eliminación de subciclos,12,18,1.603,0,1,resuelto
+graph34.hcp,MILP con eliminación de subciclos,12,18,18.019,,0,sin ciclo encontrado
+graph36.hcp,MILP con eliminación de subciclos,12,18,18.008,,0,sin ciclo encontrado
+graph38.hcp,MILP con eliminación de subciclos,12,18,18.006,,0,sin ciclo encontrado
+graph40.hcp,MILP con eliminación de subciclos,12,18,18.027,,0,sin ciclo encontrado
+graph42.hcp,MILP con eliminación de subciclos,12,18,18.013,,0,sin ciclo encontrado
+graph44.hcp,MILP con eliminación de subciclos,12,18,18.008,,0,sin ciclo encontrado
+graph45.hcp,MILP con eliminación de subciclos,12,18,18.029,,0,sin ciclo encontrado
+graph46.hcp,MILP con eliminación de subciclos,12,18,18.005,,0,sin ciclo encontrado
+graph50.hcp,MILP con eliminación de subciclos,12,18,3.011,0,1,resuelto
+graph54.hcp,MILP con eliminación de subciclos,12,18,2.833,0,1,resuelto
+graph47.hcp,MILP con eliminación de subciclos,12,18,18.039,,0,sin ciclo encontrado
+graph58.hcp,MILP con eliminación de subciclos,12,18,4.625,0,1,resuelto
+graph49.hcp,MILP con eliminación de subciclos,12,18,18.03,,0,sin ciclo encontrado
+graph51.hcp,MILP con eliminación de subciclos,12,18,18.006,,0,sin ciclo encontrado
+graph52.hcp,MILP con eliminación de subciclos,12,18,18.006,,0,sin ciclo encontrado
+graph53.hcp,MILP con eliminación de subciclos,12,18,18.011,,0,sin ciclo encontrado
+graph57.hcp,MILP con eliminación de subciclos,12,18,18.012,,0,sin ciclo encontrado
+graph55.hcp,MILP con eliminación de subciclos,12,18,18.004,,0,sin ciclo encontrado
+graph5.hcp,Ramificación con poda por grado y cortes,13,9,0.255,0,1,resuelto
+graph7.hcp,Ramificación con poda por grado y cortes,13,9,3.321,0,1,resuelto
+graph11.hcp,Ramificación con poda por grado y cortes,13,9,4.957,0,1,resuelto
+graph9.hcp,Ramificación con poda por grado y cortes,13,9,9.012,,0,sin ciclo encontrado
+graph13.hcp,Ramificación con poda por grado y cortes,13,9,9.012,,0,sin ciclo encontrado
+graph15.hcp,Ramificación con poda por grado y cortes,13,9,9.015,,0,sin ciclo encontrado
+graph17.hcp,Ramificación con poda por grado y cortes,13,9,9.006,,0,sin ciclo encontrado
+graph28.hcp,Ramificación con poda por grado y cortes,13,9,0.011,0,1,resuelto
+graph19.hcp,Ramificación con poda por grado y cortes,13,9,9.008,,0,sin ciclo encontrado
+graph20.hcp,Ramificación con poda por grado y cortes,13,9,9.004,,0,sin ciclo encontrado
+graph22.hcp,Ramificación con poda por grado y cortes,13,9,9.012,,0,sin ciclo encontrado
+graph24.hcp,Ramificación con poda por grado y cortes,13,9,9.013,,0,sin ciclo encontrado
+graph26.hcp,Ramificación con poda por grado y cortes,13,9,9.013,,0,sin ciclo encontrado
+graph36.hcp,Ramificación con poda por grado y cortes,13,9,0.021,0,1,resuelto
+graph30.hcp,Ramificación con poda por grado y cortes,13,9,9.006,,0,sin ciclo encontrado
+graph32.hcp,Ramificación con poda por grado y cortes,13,9,9.008,,0,sin ciclo encontrado
+graph34.hcp,Ramificación con poda por grado y cortes,13,9,9.005,,0,sin ciclo encontrado
+graph38.hcp,Ramificación con poda por grado y cortes,13,9,9.008,,0,sin ciclo encontrado
+graph40.hcp,Ramificación con poda por grado y cortes,13,9,9.007,,0,sin ciclo encontrado
+graph42.hcp,Ramificación con poda por grado y cortes,13,9,9.008,,0,sin ciclo encontrado
+graph44.hcp,Ramificación con poda por grado y cortes,13,9,9.007,,0,sin ciclo encontrado
+graph45.hcp,Ramificación con poda por grado y cortes,13,9,9.007,,0,sin ciclo encontrado
+graph53.hcp,Ramificación con poda por grado y cortes,13,9,0.024,0,1,resuelto
+graph57.hcp,Ramificación con poda por grado y cortes,13,9,0.018,0,1,resuelto
+graph46.hcp,Ramificación con poda por grado y cortes,13,9,9.009,,0,sin ciclo encontrado
+graph47.hcp,Ramificación con poda por grado y cortes,13,9,9.012,,0,sin ciclo encontrado
+graph49.hcp,Ramificación con poda por grado y cortes,13,9,9.012,,0,sin ciclo encontrado
+graph51.hcp,Ramificación con poda por grado y cortes,13,9,9.009,,0,sin ciclo encontrado
+graph52.hcp,Ramificación con poda por grado y cortes,13,9,9.007,,0,sin ciclo encontrado
+graph55.hcp,Ramificación con poda por grado y cortes,13,9,9.006,,0,sin ciclo encontrado
+graph15.hcp,MILP guiado por ruta de ACO + 2-opt,14,15,15.004,,0,sin ciclo encontrado
+graph20.hcp,MILP guiado por ruta de ACO + 2-opt,14,15,15.003,,0,sin ciclo encontrado
+graph13.hcp,MILP guiado por ruta de ACO + 2-opt,14,15,15.004,,0,sin ciclo encontrado
+graph9.hcp,MILP guiado por ruta de ACO + 2-opt,14,15,15.006,,0,sin ciclo encontrado
+graph17.hcp,MILP guiado por ruta de ACO + 2-opt,14,15,15.009,,0,sin ciclo encontrado
+graph19.hcp,MILP guiado por ruta de ACO + 2-opt,14,15,15.011,,0,sin ciclo encontrado
+graph22.hcp,MILP guiado por ruta de ACO + 2-opt,14,15,15.003,,0,sin ciclo encontrado
+graph26.hcp,MILP guiado por ruta de ACO + 2-opt,14,15,15.005,,0,sin ciclo encontrado
+graph24.hcp,MILP guiado por ruta de ACO + 2-opt,14,15,15.007,,0,sin ciclo encontrado
+graph30.hcp,MILP guiado por ruta de ACO + 2-opt,14,15,15.009,,0,sin ciclo encontrado
+graph34.hcp,MILP guiado por ruta de ACO + 2-opt,14,15,15.002,,0,sin ciclo encontrado
+graph32.hcp,MILP guiado por ruta de ACO + 2-opt,14,15,15.009,,0,sin ciclo encontrado
+graph44.hcp,MILP guiado por ruta de ACO + 2-opt,14,15,15.004,,0,sin ciclo encontrado
+graph45.hcp,MILP guiado por ruta de ACO + 2-opt,14,15,15.005,,0,sin ciclo encontrado
+graph38.hcp,MILP guiado por ruta de ACO + 2-opt,14,15,15.014,,0,sin ciclo encontrado
+graph46.hcp,MILP guiado por ruta de ACO + 2-opt,14,15,15.004,,0,sin ciclo encontrado
+graph42.hcp,MILP guiado por ruta de ACO + 2-opt,14,15,15.025,,0,sin ciclo encontrado
+graph40.hcp,MILP guiado por ruta de ACO + 2-opt,14,15,15.032,,0,sin ciclo encontrado
+graph49.hcp,MILP guiado por ruta de ACO + 2-opt,14,15,15.005,,0,sin ciclo encontrado
+graph47.hcp,MILP guiado por ruta de ACO + 2-opt,14,15,15.008,,0,sin ciclo encontrado
+graph51.hcp,MILP guiado por ruta de ACO + 2-opt,14,15,15.009,,0,sin ciclo encontrado
+graph52.hcp,MILP guiado por ruta de ACO + 2-opt,14,15,15.018,,0,sin ciclo encontrado
+graph55.hcp,MILP guiado por ruta de ACO + 2-opt,14,15,15.004,,0,sin ciclo encontrado

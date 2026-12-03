@@ -1,0 +1,2 @@
+python 3.12.3 | Linux-7.0.0-34-generic-x86_64-with-glibc2.39 | x86_64 | núcleos 12 | workers 1
+fecha 2026-11-17 07:15:39 | max_evals 100000 | time_limit 5.0s | seeds 0..4

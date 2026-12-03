@@ -1,0 +1,54 @@
+$ python -m experiments.benchmark --instances data/test_instances/graph1.hcp data/test_instances/graph24.hcp --algorithms sa sa_2opt ga bee aco_ls --seeds 5 --time-limit 5 --out results/evidencia/bench
+50 corridas pendientes (ya hechas: 0). Cota superior de duración: 4 min con 1 proceso(s).
+[1/50] sa graph1 semilla 0: fitness 12 (0.2319 s) | 0.0 min
+[2/50] sa graph1 semilla 1: fitness 11 (0.2197 s) | 0.0 min
+[3/50] sa graph1 semilla 2: fitness 8 (0.2189 s) | 0.0 min
+[4/50] sa graph1 semilla 3: fitness 11 (0.2259 s) | 0.0 min
+[5/50] sa graph1 semilla 4: fitness 11 (0.2309 s) | 0.0 min
+[6/50] sa_2opt graph1 semilla 0: fitness 1 (0.2072 s) | 0.0 min
+[7/50] sa_2opt graph1 semilla 1: fitness 1 (0.2183 s) | 0.0 min
+[8/50] sa_2opt graph1 semilla 2: fitness 1 (0.2089 s) | 0.0 min
+[9/50] sa_2opt graph1 semilla 3: fitness 1 (0.2111 s) | 0.0 min
+[10/50] sa_2opt graph1 semilla 4: fitness 2 (0.2005 s) | 0.0 min
+[11/50] ga graph1 semilla 0: fitness 6 (2.0092 s) | 0.1 min
+[12/50] ga graph1 semilla 1: fitness 3 (1.9996 s) | 0.1 min
+[13/50] ga graph1 semilla 2: fitness 4 (2.0081 s) | 0.1 min
+[14/50] ga graph1 semilla 3: fitness 6 (2.1088 s) | 0.2 min
+[15/50] ga graph1 semilla 4: fitness 6 (2.0403 s) | 0.2 min
+[16/50] bee graph1 semilla 0: fitness 3 (0.2478 s) | 0.2 min
+[17/50] bee graph1 semilla 1: fitness 3 (0.2495 s) | 0.2 min
+[18/50] bee graph1 semilla 2: fitness 4 (0.2606 s) | 0.2 min
+[19/50] bee graph1 semilla 3: fitness 4 (0.2486 s) | 0.2 min
+[20/50] bee graph1 semilla 4: fitness 6 (0.2496 s) | 0.2 min
+[21/50] aco_ls graph1 semilla 0: fitness 0 (0.1292 s) | 0.2 min
+[22/50] aco_ls graph1 semilla 1: fitness 0 (2.8979 s) | 0.3 min
+[23/50] aco_ls graph1 semilla 2: fitness 0 (0.2283 s) | 0.3 min
+[24/50] aco_ls graph1 semilla 3: fitness 0 (0.7042 s) | 0.3 min
+[25/50] aco_ls graph1 semilla 4: fitness 0 (0.243 s) | 0.3 min
+[26/50] sa graph24 semilla 0: fitness 64 (0.2105 s) | 0.3 min
+[27/50] sa graph24 semilla 1: fitness 62 (0.2128 s) | 0.3 min
+[28/50] sa graph24 semilla 2: fitness 63 (0.2117 s) | 0.3 min
+[29/50] sa graph24 semilla 3: fitness 63 (0.2111 s) | 0.3 min
+[30/50] sa graph24 semilla 4: fitness 58 (0.2104 s) | 0.3 min
+[31/50] sa_2opt graph24 semilla 0: fitness 18 (0.2001 s) | 0.3 min
+[32/50] sa_2opt graph24 semilla 1: fitness 18 (0.2021 s) | 0.3 min
+[33/50] sa_2opt graph24 semilla 2: fitness 17 (0.2018 s) | 0.3 min
+[34/50] sa_2opt graph24 semilla 3: fitness 19 (0.201 s) | 0.3 min
+[35/50] sa_2opt graph24 semilla 4: fitness 16 (0.2011 s) | 0.3 min
+[36/50] ga graph24 semilla 0: fitness 35 (3.8446 s) | 0.4 min
+[37/50] ga graph24 semilla 1: fitness 32 (3.7997 s) | 0.5 min
+[38/50] ga graph24 semilla 2: fitness 33 (3.7842 s) | 0.5 min
+[39/50] ga graph24 semilla 3: fitness 30 (3.7923 s) | 0.6 min
+[40/50] ga graph24 semilla 4: fitness 30 (3.7853 s) | 0.6 min
+[41/50] bee graph24 semilla 0: fitness 53 (0.2575 s) | 0.7 min
+[42/50] bee graph24 semilla 1: fitness 58 (0.2566 s) | 0.7 min
+[43/50] bee graph24 semilla 2: fitness 54 (0.2557 s) | 0.7 min
+[44/50] bee graph24 semilla 3: fitness 54 (0.2605 s) | 0.7 min
+[45/50] bee graph24 semilla 4: fitness 51 (0.2557 s) | 0.7 min
+[46/50] aco_ls graph24 semilla 0: fitness 1 (5.0028 s) | 0.8 min
+[47/50] aco_ls graph24 semilla 1: fitness 1 (5.001 s) | 0.8 min
+[48/50] aco_ls graph24 semilla 2: fitness 1 (5.0018 s) | 0.9 min
+[49/50] aco_ls graph24 semilla 3: fitness 1 (5.0008 s) | 1.0 min
+[50/50] aco_ls graph24 semilla 4: fitness 1 (5.0019 s) | 1.1 min
+
+# tiempo real: 65.34 s

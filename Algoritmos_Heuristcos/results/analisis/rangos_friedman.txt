@@ -1,0 +1,14 @@
+Rango medio por algoritmo (1 = mejor fitness medio; sobre las instancias):
+algoritmo
+ACO + 2-opt + prepro.     1.38
+ACO + 2-opt               1.62
+ACO                       3.00
+SA (2-opt)                4.25
+GA                        5.25
+Bee Colony                6.50
+SA (swap)                 7.00
+GA (ER)                   7.25
+DE                        8.75
+PSO                      10.00
+
+Friedman: chi2=33.767, p=0.0001 (bloques = 4 instancias)

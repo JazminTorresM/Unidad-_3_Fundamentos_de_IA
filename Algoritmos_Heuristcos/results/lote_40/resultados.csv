@@ -1,0 +1,41 @@
+archivo,n,m,faltantes_antes,faltantes_final,resuelto,metodo_solucion,semilla_solucion,segundos_solucion,ciclo
+graph5.hcp,90,135,1,0,1,Ramificación con poda por grado y cortes,13,0.255,tours/graph5.tour
+graph7.hcp,102,153,1,0,1,Ramificación con poda por grado y cortes,13,3.321,tours/graph7.tour
+graph9.hcp,114,171,1,1,0,,,,
+graph11.hcp,126,189,1,0,1,Ramificación con poda por grado y cortes,13,4.957,tours/graph11.tour
+graph13.hcp,138,207,1,1,0,,,,
+graph15.hcp,150,225,1,1,0,,,,
+graph16.hcp,156,235,1,0,1,MILP con eliminación de subciclos,12,3.246,tours/graph16.tour
+graph17.hcp,162,243,1,1,0,,,,
+graph19.hcp,170,390,1,1,0,,,,
+graph20.hcp,174,261,1,1,0,,,,
+graph21.hcp,180,271,1,0,1,MILP con eliminación de subciclos,12,1.017,tours/graph21.tour
+graph22.hcp,186,279,1,1,0,,,,
+graph24.hcp,198,297,1,1,0,,,,
+graph25.hcp,204,307,1,0,1,MILP con eliminación de subciclos,12,1.489,tours/graph25.tour
+graph26.hcp,210,315,1,1,0,,,,
+graph28.hcp,222,333,1,0,1,Ramificación con poda por grado y cortes,13,0.011,tours/graph28.tour
+graph29.hcp,228,343,1,0,1,MILP con eliminación de subciclos,12,2.373,tours/graph29.tour
+graph30.hcp,234,351,1,1,0,,,,
+graph32.hcp,246,369,1,1,0,,,,
+graph33.hcp,252,379,1,0,1,MILP con eliminación de subciclos,12,1.324,tours/graph33.tour
+graph34.hcp,258,387,1,1,0,,,,
+graph36.hcp,270,405,1,0,1,Ramificación con poda por grado y cortes,13,0.021,tours/graph36.tour
+graph37.hcp,276,415,1,0,1,MILP con eliminación de subciclos,12,3.428,tours/graph37.tour
+graph38.hcp,282,423,1,1,0,,,,
+graph40.hcp,294,441,1,1,0,,,,
+graph41.hcp,300,451,1,0,1,MILP con eliminación de subciclos,12,1.603,tours/graph41.tour
+graph42.hcp,306,459,1,1,0,,,,
+graph44.hcp,318,477,1,1,0,,,,
+graph45.hcp,324,487,1,1,0,,,,
+graph46.hcp,330,495,1,1,0,,,,
+graph47.hcp,334,502,1,1,0,,,,
+graph49.hcp,342,513,1,1,0,,,,
+graph50.hcp,348,523,1,0,1,MILP con eliminación de subciclos,12,3.011,tours/graph50.tour
+graph51.hcp,354,531,1,1,0,,,,
+graph52.hcp,358,538,1,1,0,,,,
+graph53.hcp,366,549,1,0,1,Ramificación con poda por grado y cortes,13,0.024,tours/graph53.tour
+graph54.hcp,372,559,1,0,1,MILP con eliminación de subciclos,12,2.833,tours/graph54.tour
+graph57.hcp,390,585,1,0,1,Ramificación con poda por grado y cortes,13,0.018,tours/graph57.tour
+graph58.hcp,396,595,1,0,1,MILP con eliminación de subciclos,12,4.625,tours/graph58.tour
+graph55.hcp,378,567,2,1,0,,,,

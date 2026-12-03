@@ -1,0 +1,15 @@
+$ python -m experiments.runner --instance data/test_instances/graph1.hcp --algorithm aco_ls --seeds 10 --max-iter 100000 --time-limit 30 --out results/evidencia/runner_aco_ls_graph1.csv && column -s, -t results/evidencia/runner_aco_ls_graph1.csv | cut -c1-200
+aco_ls en graph1.hcp: 10/10 éxitos -> results/evidencia/runner_aco_ls_graph1.csv
+algoritmo  instancia   n   m   sha256        semilla  fitness  exito  valido_independiente  tiempo_s  iteraciones
+aco_ls     graph1.hcp  66  99  47fc53d1b346  0        0        1      1                     0.1227    95
+aco_ls     graph1.hcp  66  99  47fc53d1b346  1        0        1      1                     2.9134    2320
+aco_ls     graph1.hcp  66  99  47fc53d1b346  2        0        1      1                     0.2296    180
+aco_ls     graph1.hcp  66  99  47fc53d1b346  3        0        1      1                     0.821     560
+aco_ls     graph1.hcp  66  99  47fc53d1b346  4        0        1      1                     0.245     195
+aco_ls     graph1.hcp  66  99  47fc53d1b346  5        0        1      1                     1.0879    850
+aco_ls     graph1.hcp  66  99  47fc53d1b346  6        0        1      1                     0.1011    80
+aco_ls     graph1.hcp  66  99  47fc53d1b346  7        0        1      1                     0.4781    375
+aco_ls     graph1.hcp  66  99  47fc53d1b346  8        0        1      1                     0.3202    255
+aco_ls     graph1.hcp  66  99  47fc53d1b346  9        0        1      1                     0.5328    415
+
+# tiempo real: 7.06 s

@@ -1,0 +1,14 @@
+$ python -m experiments.resolver --instance data/test_instances/envelope6.hcp --algorithm sa_2opt --seed 1 ; python -m experiments.resolver --instance data/test_instances/ejemplo6.hcp --algorithm ga --seed 0 ; python -m experiments.resolver --instance data/test_instances/graph24.hcp --algorithm sa_2opt --seed 3 --time-limit 10
+Instancia envelope6: n=6, m=9 | algoritmo sa_2opt | semilla 1
+Aristas faltantes: 0 | ciclo hamiltoniano válido: SÍ | 0.00 s | 5 evaluaciones
+Arreglo de vértices propuesto (regresa al primero): [1, 5, 4, 3, 6, 2]
+Tour guardado en results/tours/sa_2opt_envelope6_s1.tour
+Instancia ejemplo6: n=6, m=7 | algoritmo ga | semilla 0
+Aristas faltantes: 0 | ciclo hamiltoniano válido: SÍ | 0.00 s | 50 evaluaciones
+Arreglo de vértices propuesto (regresa al primero): [4, 5, 6, 3, 2, 1]
+Tour guardado en results/tours/ga_ejemplo6_s0.tour
+Instancia graph24: n=198, m=297 | algoritmo sa_2opt | semilla 3
+Aristas faltantes: 19 | ciclo hamiltoniano válido: NO | 0.21 s | 100000 evaluaciones
+Arreglo de vértices propuesto (regresa al primero): [1, 39, 166, 124, 83, 89, 169, 183, 134, 152, 88, 143, 138, 108, 120, 112, 18, 82, 147, 67, 9, 100, 48, 77, 160, 165, 61, 173, 104, 163, '...', 106, 10, 174, 157, 47, 181, 55, 180, 127, 74]
+
+# tiempo real: 0.68 s
